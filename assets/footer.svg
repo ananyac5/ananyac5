@@ -1,0 +1,116 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="70%">
+      <stop offset="0%" stop-color="#130910"/>
+      <stop offset="50%" stop-color="#481024"/>
+      <stop offset="100%" stop-color="#941334"/>
+    </linearGradient>
+
+    <clipPath id="frame">
+      <rect width="1000" height="180" rx="14"/>
+    </clipPath>
+
+    <style>
+      .star {
+        animation: twinkle 4s ease-in-out infinite;
+      }
+
+      .slow {
+        animation: twinkle 6s ease-in-out infinite;
+      }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Crimson background -->
+    <rect width="1000" height="180" fill="url(#background)"/>
+
+    <!-- Twinkling stars -->
+    <g fill="#ffd0df">
+      <circle class="star" cx="35" cy="25" r="2"/>
+      <circle class="slow" cx="95" cy="80" r="1.5"/>
+      <circle class="star" cx="165" cy="35" r="1.8"/>
+      <circle class="slow" cx="220" cy="120" r="2"/>
+      <circle class="star" cx="285" cy="20" r="1.5"/>
+      <circle class="slow" cx="385" cy="15" r="1.8"/>
+      <circle class="star" cx="610" cy="20" r="1.5"/>
+      <circle class="slow" cx="710" cy="35" r="2"/>
+      <circle class="star" cx="780" cy="115" r="1.5"/>
+      <circle class="slow" cx="845" cy="45" r="2"/>
+      <circle class="star" cx="915" cy="85" r="1.8"/>
+      <circle class="slow" cx="970" cy="25" r="1.5"/>
+    </g>
+
+    <!-- Decorative orbital rings -->
+    <g fill="none" stroke="#ff7899" opacity="0.18">
+      <circle cx="0" cy="90" r="65"/>
+      <circle cx="0" cy="90" r="100"/>
+      <circle cx="0" cy="90" r="135"/>
+      <circle cx="1000" cy="90" r="65"/>
+      <circle cx="1000" cy="90" r="100"/>
+      <circle cx="1000" cy="90" r="135"/>
+    </g>
+
+    <!-- Animated crimson waves -->
+    <path fill="#ff527b" opacity="0.18"
+          d="M0 140 Q250 100 500 140 T1000 130 V180 H0 Z">
+      <animate attributeName="d"
+        dur="8s"
+        repeatCount="indefinite"
+        values="
+        M0 140 Q250 100 500 140 T1000 130 V180 H0 Z;
+        M0 130 Q250 175 500 130 T1000 145 V180 H0 Z;
+        M0 140 Q250 100 500 140 T1000 130 V180 H0 Z"/>
+    </path>
+
+    <path fill="#ff527b" opacity="0.15"
+          d="M0 160 Q250 130 500 160 T1000 150 V180 H0 Z">
+      <animate attributeName="d"
+        dur="10s"
+        repeatCount="indefinite"
+        values="
+        M0 160 Q250 130 500 160 T1000 150 V180 H0 Z;
+        M0 150 Q250 180 500 150 T1000 165 V180 H0 Z;
+        M0 160 Q250 130 500 160 T1000 150 V180 H0 Z"/>
+    </path>
+
+    <!-- Closing message -->
+    <text x="500" y="48"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="17"
+          letter-spacing="6"
+          fill="#ffcad9">
+      STAY CURIOUS.
+    </text>
+
+    <text x="500" y="91"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="36"
+          font-weight="bold"
+          letter-spacing="5"
+          fill="#ffffff">
+      KEEP BUILDING.
+    </text>
+
+    <text x="500" y="126"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="15"
+          letter-spacing="2"
+          fill="#ffadc3">
+      ✦ The journey continues ✦
+    </text>
+
+  </g>
+
+</svg>
