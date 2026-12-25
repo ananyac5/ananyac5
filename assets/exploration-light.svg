@@ -1,0 +1,121 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+
+  <defs>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f5"/>
+      <stop offset="100%" stop-color="#fce0e9"/>
+    </linearGradient>
+
+    <style>
+      .heading {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 21px;
+        font-weight: 600;
+        fill: #8a2142;
+      }
+
+      .description {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        fill: #885064;
+      }
+
+      .symbol {
+        fill: none;
+        stroke: #b42348;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        animation: pulse 4s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Artificial Intelligence -->
+  <g transform="translate(5,5)">
+    <rect width="485" height="125" rx="12"
+          fill="url(#card)" stroke="#d99bad"/>
+
+    <g class="symbol" transform="translate(222,15)">
+      <rect x="8" y="8" width="26" height="26" rx="5"/>
+      <rect x="15" y="15" width="12" height="12" rx="2"/>
+      <path d="M14 2 V8 M28 2 V8
+               M14 34 V40 M28 34 V40
+               M2 14 H8 M2 28 H8
+               M34 14 H40 M34 28 H40"/>
+    </g>
+
+    <text x="242.5" y="79" text-anchor="middle" class="heading">
+      Artificial Intelligence
+    </text>
+    <text x="242.5" y="104" text-anchor="middle" class="description">
+      Machine learning &amp; intelligent systems
+    </text>
+  </g>
+
+  <!-- Data Science -->
+  <g transform="translate(510,5)">
+    <rect width="485" height="125" rx="12"
+          fill="url(#card)" stroke="#d99bad"/>
+
+    <g class="symbol" transform="translate(222,15)">
+      <path d="M4 37 H40 M4 37 V5"/>
+      <path d="M11 31 V22 M20 31 V15
+               M29 31 V19 M38 31 V6"/>
+      <path d="M10 15 L20 7 L29 12 L39 2"/>
+    </g>
+
+    <text x="242.5" y="79" text-anchor="middle" class="heading">
+      Data Science
+    </text>
+    <text x="242.5" y="104" text-anchor="middle" class="description">
+      Statistics &amp; predictive analytics
+    </text>
+  </g>
+
+  <!-- Healthcare and Bioinformatics -->
+  <g transform="translate(5,145)">
+    <rect width="485" height="125" rx="12"
+          fill="url(#card)" stroke="#d99bad"/>
+
+    <g class="symbol" transform="translate(222,15)">
+      <path d="M21 37 L5 21
+               C-7 7 10 -3 21 10
+               C32 -3 49 7 37 21 Z"/>
+      <path d="M5 20 H13 L17 13
+               L23 27 L28 20 H37"/>
+    </g>
+
+    <text x="242.5" y="79" text-anchor="middle" class="heading">
+      Healthcare &amp; Bioinformatics
+    </text>
+    <text x="242.5" y="104" text-anchor="middle" class="description">
+      Clinical data &amp; computational biology
+    </text>
+  </g>
+
+  <!-- Quantitative Finance -->
+  <g transform="translate(510,145)">
+    <rect width="485" height="125" rx="12"
+          fill="url(#card)" stroke="#d99bad"/>
+
+    <g class="symbol" transform="translate(222,15)">
+      <path d="M3 35 L15 22 L24 29 L39 7"/>
+      <path d="M27 7 H39 V19"/>
+    </g>
+
+    <text x="242.5" y="79" text-anchor="middle" class="heading">
+      Quantitative Finance
+    </text>
+    <text x="242.5" y="104" text-anchor="middle" class="description">
+      Financial data &amp; mathematical modeling
+    </text>
+  </g>
+
+</svg>

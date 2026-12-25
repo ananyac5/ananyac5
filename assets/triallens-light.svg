@@ -1,0 +1,104 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7f9"/>
+      <stop offset="100%" stop-color="#fce5eb"/>
+    </linearGradient>
+
+    <style>
+      .heartbeat {
+        stroke-dasharray: 300;
+        stroke-dashoffset: 300;
+        animation: draw 4s ease-in-out infinite;
+      }
+
+      @keyframes draw {
+        0% { stroke-dashoffset: 300; opacity: 0.3; }
+        50% { stroke-dashoffset: 0; opacity: 1; }
+        85% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="998" height="203" rx="14"
+        fill="url(#background)" stroke="#d99bad"/>
+
+  <!-- Project number -->
+  <text x="28" y="30" font-family="monospace"
+        font-size="14" letter-spacing="2" fill="#9e3452">
+    01 / FEATURED PROJECT
+  </text>
+
+  <!-- Project title -->
+  <text x="28" y="68" font-family="Arial, sans-serif"
+        font-size="30" font-weight="bold" fill="#941334">
+    TrialLens AI
+  </text>
+
+  <!-- Category -->
+  <text x="28" y="94" font-family="Arial, sans-serif"
+        font-size="15" fill="#885064">
+    Healthcare · Data Science · Artificial Intelligence
+  </text>
+
+  <!-- Description -->
+  <text x="28" y="124" font-family="Arial, sans-serif"
+        font-size="17" fill="#593340">
+    Analyzing clinical trial data integrity, recruitment barriers,
+  </text>
+
+  <text x="28" y="147" font-family="Arial, sans-serif"
+        font-size="17" fill="#593340">
+    and healthcare accessibility.
+  </text>
+
+  <!-- Python badge -->
+  <rect x="28" y="167" width="85" height="25" rx="5"
+        fill="#f8dce5" stroke="#d99bad"/>
+  <text x="70.5" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#8a2142">Python</text>
+
+  <!-- SQL badge -->
+  <rect x="123" y="167" width="62" height="25" rx="5"
+        fill="#f8dce5" stroke="#d99bad"/>
+  <text x="154" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#8a2142">SQL</text>
+
+  <!-- PostgreSQL badge -->
+  <rect x="195" y="167" width="110" height="25" rx="5"
+        fill="#f8dce5" stroke="#d99bad"/>
+  <text x="250" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#8a2142">PostgreSQL</text>
+
+  <!-- Development status -->
+  <circle cx="330" cy="180" r="4" fill="#b42348">
+    <animate attributeName="opacity"
+             values="0.3;1;0.3"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <text x="342" y="184" font-family="monospace"
+        font-size="11" fill="#885064">
+    IN DEVELOPMENT
+  </text>
+
+  <!-- Animated heartbeat -->
+  <path class="heartbeat"
+        d="M755 105 H790 L808 83 L828 142 L850 60 L870 105 H960"
+        fill="none" stroke="#b42348" stroke-width="3"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Arrow -->
+  <path d="M943 25 H970 V52 M970 25 L943 52"
+        fill="none" stroke="#941334"
+        stroke-width="2" stroke-linecap="round"/>
+
+</svg>

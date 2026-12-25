@@ -1,0 +1,145 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7f9"/>
+      <stop offset="100%" stop-color="#fce5eb"/>
+    </linearGradient>
+
+    <style>
+      .node {
+        animation: pulse 3s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="998" height="203" rx="14"
+        fill="url(#background)" stroke="#d99bad"/>
+
+  <!-- Project number -->
+  <text x="28" y="30" font-family="monospace"
+        font-size="14" letter-spacing="2" fill="#9e3452">
+    04 / RESEARCH PROJECT
+  </text>
+
+  <!-- Project title -->
+  <text x="28" y="68" font-family="Arial, sans-serif"
+        font-size="30" font-weight="bold" fill="#941334">
+    Túngara Frog Transcriptomics
+  </text>
+
+  <!-- Category -->
+  <text x="28" y="94" font-family="Arial, sans-serif"
+        font-size="15" fill="#885064">
+    Computational Biology · Neuroscience · Transcriptomics
+  </text>
+
+  <!-- Description -->
+  <text x="28" y="124" font-family="Arial, sans-serif"
+        font-size="17" fill="#593340">
+    Exploring neural gene expression and responses to acoustic
+  </text>
+
+  <text x="28" y="147" font-family="Arial, sans-serif"
+        font-size="17" fill="#593340">
+    mating signals through single-nucleus RNA sequencing.
+  </text>
+
+  <!-- R badge -->
+  <rect x="28" y="167" width="45" height="25" rx="5"
+        fill="#f8dce5" stroke="#d99bad"/>
+  <text x="50.5" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#8a2142">R</text>
+
+  <!-- RNA-seq badge -->
+  <rect x="83" y="167" width="90" height="25" rx="5"
+        fill="#f8dce5" stroke="#d99bad"/>
+  <text x="128" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#8a2142">RNA-seq</text>
+
+  <!-- Bioinformatics badge -->
+  <rect x="183" y="167" width="120" height="25" rx="5"
+        fill="#f8dce5" stroke="#d99bad"/>
+  <text x="243" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#8a2142">Bioinformatics</text>
+
+  <!-- Decorative orbit -->
+  <circle cx="855" cy="105" r="79"
+          fill="none" stroke="#b42348"
+          stroke-dasharray="4 7" opacity="0.2"/>
+
+  <!-- Neural network -->
+  <g transform="translate(765,30)">
+
+    <!-- Neural connections -->
+    <g fill="none" stroke="#b42348"
+       stroke-width="1.2" opacity="0.4">
+
+      <path d="M25 40 L90 25 L155 45"/>
+      <path d="M25 40 L90 75 L155 45"/>
+      <path d="M25 40 L90 125 L155 110"/>
+      <path d="M25 110 L90 25 L155 110"/>
+      <path d="M25 110 L90 75 L155 110"/>
+      <path d="M25 110 L90 125 L155 45"/>
+      <path d="M90 25 V125"/>
+
+    </g>
+
+    <!-- Animated neural nodes -->
+    <g fill="#b42348">
+
+      <circle class="node" cx="25" cy="40" r="5"/>
+
+      <circle class="node" cx="25" cy="110" r="5"
+              style="animation-delay:0.5s"/>
+
+      <circle class="node" cx="90" cy="25" r="5"
+              style="animation-delay:1s"/>
+
+      <circle class="node" cx="90" cy="75" r="8"
+              style="animation-delay:1.5s"/>
+
+      <circle class="node" cx="90" cy="125" r="5"
+              style="animation-delay:2s"/>
+
+      <circle class="node" cx="155" cy="45" r="5"
+              style="animation-delay:2.5s"/>
+
+      <circle class="node" cx="155" cy="110" r="5"
+              style="animation-delay:3s"/>
+
+    </g>
+
+    <!-- Traveling neural signals -->
+    <circle r="3" fill="#8a2142">
+      <animateMotion
+        path="M25 40 L90 75 L155 110"
+        dur="3s"
+        repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="3" fill="#8a2142">
+      <animateMotion
+        path="M25 110 L90 75 L155 45"
+        dur="4s"
+        repeatCount="indefinite"/>
+    </circle>
+
+  </g>
+
+  <!-- Arrow -->
+  <path d="M943 25 H970 V52 M970 25 L943 52"
+        fill="none" stroke="#941334"
+        stroke-width="2" stroke-linecap="round"/>
+
+</svg>

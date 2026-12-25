@@ -22,6 +22,7 @@ jobs:
           github_user_name: ananyac5
           outputs: |
             dist/crimson-snake.svg?palette=github-dark&color_snake=#FF6685&color_dots=#21262D,#421526,#80213E,#BA3155,#FF6685
+            dist/crimson-snake-light.svg?palette=github-light&color_snake=#B42348&color_dots=#F3E5E9,#F2C5D2,#DF8FA7,#C64E73,#941334
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
