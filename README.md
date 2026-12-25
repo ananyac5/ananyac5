@@ -66,3 +66,15 @@ My interests span machine learning, computational biology, healthcare technology
 </div>
 
 <br/>
+
+
+---
+
+## ✦ 04 / MY TOOLBOX
+
+<div align="center">
+  <img src="assets/toolbox.svg" width="100%" alt="Programming languages, data science, machine learning, web development, bioinformatics, cloud computing, and developer tools"/>
+</div>
+
+<br/>
+
