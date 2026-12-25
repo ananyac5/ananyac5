@@ -95,3 +95,27 @@ My interests span machine learning, computational biology, healthcare technology
 
 <br/>
 
+
+---
+
+## ✦ 06 / LET'S CONNECT
+
+<div align="center">
+
+Always open to connecting with curious minds, collaborating on meaningful projects, and exploring new opportunities.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sai-ananya-chintalapati-63a4b7387/">
+  <img src="https://img.shields.io/badge/LinkedIn-351221?style=for-the-badge&logo=linkedin&logoColor=FF829E" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/ananyac5">
+  <img src="https://img.shields.io/badge/GitHub-351221?style=for-the-badge&logo=github&logoColor=FF829E" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Stay curious. Keep building."/>
+
+</div>
+
