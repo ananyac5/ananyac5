@@ -78,3 +78,20 @@ My interests span machine learning, computational biology, healthcare technology
 
 <br/>
 
+
+---
+
+## ✦ 05 / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ananyac5/ananyac5/output/crimson-snake.svg" width="100%" alt="Crimson contribution snake animation"/>
+
+  <br/>
+
+  <i>Every contribution is a step forward.</i>
+
+</div>
+
+<br/>
+
