@@ -29,3 +29,40 @@ My interests span machine learning, computational biology, healthcare technology
 
 <br/>
 
+
+
+---
+
+## ✦ 03 / SELECTED WORK
+
+<div align="center">
+
+  <a href="https://github.com/ananyac5/triallens-ai">
+    <img src="assets/triallens.svg" width="100%" alt="TrialLens AI"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/ananyac5/replate-ai">
+    <img src="assets/replate.svg" width="100%" alt="RePlate AI"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/ananyac5/southern-flounder-gene-conservation">
+    <img src="assets/flounder.svg" width="100%" alt="Southern Flounder Gene Conservation"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/ananyac5/tungara-frog-transcriptomics">
+    <img src="assets/frog.svg" width="100%" alt="Tungara Frog Transcriptomics"/>
+  </a>
+
+  <br/><br/>
+
+  <i>More projects in development...</i>
+
+</div>
+
+<br/>
