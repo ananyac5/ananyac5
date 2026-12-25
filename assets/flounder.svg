@@ -1,0 +1,131 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190d16"/>
+      <stop offset="100%" stop-color="#351221"/>
+    </linearGradient>
+
+    <style>
+      .dna {
+        animation: glow 4s ease-in-out infinite;
+      }
+
+      @keyframes glow {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="998" height="203" rx="14"
+        fill="url(#background)" stroke="#733047"/>
+
+  <!-- Project number -->
+  <text x="28" y="30" font-family="monospace"
+        font-size="14" letter-spacing="2" fill="#bd758c">
+    03 / RESEARCH PROJECT
+  </text>
+
+  <!-- Project title -->
+  <text x="28" y="68" font-family="Arial, sans-serif"
+        font-size="30" font-weight="bold" fill="#ff829e">
+    Southern Flounder Gene Conservation
+  </text>
+
+  <!-- Category -->
+  <text x="28" y="94" font-family="Arial, sans-serif"
+        font-size="15" fill="#c995a7">
+    Bioinformatics · Genomics · Computational Biology
+  </text>
+
+  <!-- Description -->
+  <text x="28" y="124" font-family="Arial, sans-serif"
+        font-size="17" fill="#e0ced7">
+    Exploring genetic conservation and sequence variation
+  </text>
+
+  <text x="28" y="147" font-family="Arial, sans-serif"
+        font-size="17" fill="#e0ced7">
+    in Southern flounder through computational analysis.
+  </text>
+
+  <!-- R badge -->
+  <rect x="28" y="167" width="45" height="25" rx="5"
+        fill="#42182a" stroke="#733047"/>
+  <text x="50.5" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#ffb4c7">R</text>
+
+  <!-- Bioinformatics badge -->
+  <rect x="83" y="167" width="120" height="25" rx="5"
+        fill="#42182a" stroke="#733047"/>
+  <text x="143" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#ffb4c7">Bioinformatics</text>
+
+  <!-- Genomics badge -->
+  <rect x="213" y="167" width="90" height="25" rx="5"
+        fill="#42182a" stroke="#733047"/>
+  <text x="258" y="184" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        fill="#ffb4c7">Genomics</text>
+
+  <!-- Decorative orbit -->
+  <circle cx="855" cy="105" r="75"
+          fill="none" stroke="#ff6685"
+          stroke-dasharray="4 7" opacity="0.2"/>
+
+  <!-- DNA double helix -->
+  <g class="dna" transform="translate(855,30)">
+
+    <!-- Connecting base pairs -->
+    <g stroke="#ff9ab5" stroke-width="2" opacity="0.5">
+      <path d="M-23 12 H23"/>
+      <path d="M-31 25 H31"/>
+      <path d="M-23 38 H23"/>
+      <path d="M-23 62 H23"/>
+      <path d="M-31 75 H31"/>
+      <path d="M-23 88 H23"/>
+      <path d="M-23 112 H23"/>
+      <path d="M-31 125 H31"/>
+      <path d="M-23 138 H23"/>
+    </g>
+
+    <!-- First strand -->
+    <path d="M0 0
+             C42 17 42 33 0 50
+             S-42 83 0 100
+             S42 133 0 150"
+          fill="none" stroke="#ff6685"
+          stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Second strand -->
+    <path d="M0 0
+             C-42 17 -42 33 0 50
+             S42 83 0 100
+             S-42 133 0 150"
+          fill="none" stroke="#ad3c64"
+          stroke-width="3.5" stroke-linecap="round"/>
+
+  </g>
+
+  <!-- Orbiting light -->
+  <circle cx="855" cy="30" r="3.5" fill="#ffb4c7">
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      from="0 855 105"
+      to="360 855 105"
+      dur="12s"
+      repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Arrow -->
+  <path d="M943 25 H970 V52 M970 25 L943 52"
+        fill="none" stroke="#ff829e"
+        stroke-width="2" stroke-linecap="round"/>
+
+</svg>
