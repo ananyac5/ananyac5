@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="205" viewBox="0 0 1000 205">
+
+    <defs>
+      <linearGradient id="background" x1="0%" y1="0%"
+        x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff7f9"/>
+        <stop offset="100%" stop-color="#fce5eb"/>
+      </linearGradient>
+
+      <style>
+        .market {
+          stroke-dasharray: 450;
+          animation: draw 5s ease-in-out infinite;
+        }
+        @keyframes draw {
+          0% { stroke-dashoffset: 450; opacity: 0.4; }
+          65%, 90% { stroke-dashoffset: 0; opacity: 1; }
+          100% { stroke-dashoffset: 0; opacity: 0.4; }
+        }
+      </style>
+    </defs>
+
+    <rect x="1" y="1" width="998" height="203" rx="14"
+      fill="url(#background)" stroke="#d99bad"/>
+
+    <g font-family="Arial, sans-serif">
+
+      <text x="28" y="30" font-family="monospace"
+        font-size="14" letter-spacing="2" fill="#885064">
+        01 / FEATURED PROJECT
+      </text>
+
+      <text x="28" y="68" font-size="30"
+        font-weight="bold" fill="#941334">
+        AEGIS
+      </text>
+
+      <text x="28" y="94" font-size="17"
+        fill="#885064">
+        Market &amp; Risk Analytics Engine
+      </text>
+
+      <text x="28" y="124" font-size="17"
+        fill="#593340">
+        Quantitative market analysis, portfolio risk modeling,
+      </text>
+
+      <text x="28" y="147" font-size="17"
+        fill="#593340">
+        Monte Carlo simulations, stress testing and backtesting.
+      </text>
+    </g>
+    
+        <rect x="28" y="167" width="85" height="25"
+          rx="5" fill="#f8dce5" stroke="#d99bad"/>
+        <text x="70.5" y="184"
+          text-anchor="middle" font-family="Arial, sans-serif"
+          font-size="12" fill="#8a2142">Python</text>
+        
+        <rect x="123" y="167" width="85" height="25"
+          rx="5" fill="#f8dce5" stroke="#d99bad"/>
+        <text x="165.5" y="184"
+          text-anchor="middle" font-family="Arial, sans-serif"
+          font-size="12" fill="#8a2142">NumPy</text>
+        
+        <rect x="218" y="167" width="75" height="25"
+          rx="5" fill="#f8dce5" stroke="#d99bad"/>
+        <text x="255.5" y="184"
+          text-anchor="middle" font-family="Arial, sans-serif"
+          font-size="12" fill="#8a2142">SciPy</text>
+        
+        <rect x="303" y="167" width="85" height="25"
+          rx="5" fill="#f8dce5" stroke="#d99bad"/>
+        <text x="345.5" y="184"
+          text-anchor="middle" font-family="Arial, sans-serif"
+          font-size="12" fill="#8a2142">FastAPI</text>
+        
+        <rect x="398" y="167" width="110" height="25"
+          rx="5" fill="#f8dce5" stroke="#d99bad"/>
+        <text x="453.0" y="184"
+          text-anchor="middle" font-family="Arial, sans-serif"
+          font-size="12" fill="#8a2142">PostgreSQL</text>
+        
+        <rect x="518" y="167" width="80" height="25"
+          rx="5" fill="#f8dce5" stroke="#d99bad"/>
+        <text x="558.0" y="184"
+          text-anchor="middle" font-family="Arial, sans-serif"
+          font-size="12" fill="#8a2142">Docker</text>
+        
+    <g transform="translate(755,45)">
+
+      <g stroke="#d99bad" opacity="0.45"
+        stroke-width="1" fill="none">
+        <path d="M0 0 V115 H200
+                 M0 30 H200 M0 60 H200 M0 90 H200
+                 M50 0 V115 M100 0 V115 M150 0 V115"/>
+      </g>
+
+      <path d="M0 95 L25 75 L45 87 L70 45
+               L95 65 L115 32 L140 52 L165 15
+               L180 30 L200 5 V115 H0 Z"
+        fill="#b42348" opacity="0.08"/>
+
+      <path class="market"
+        d="M0 95 L25 75 L45 87 L70 45
+           L95 65 L115 32 L140 52 L165 15
+           L180 30 L200 5"
+        fill="none" stroke="#b42348"
+        stroke-width="3" stroke-linejoin="round"
+        stroke-linecap="round"/>
+
+      <circle r="4" fill="#76132f">
+        <animateMotion
+          path="M0 95 L25 75 L45 87 L70 45
+                L95 65 L115 32 L140 52 L165 15
+                L180 30 L200 5"
+          dur="5s" repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <path d="M943 25 H970 V52 M970 25 L943 52"
+      fill="none" stroke="#941334"
+      stroke-width="2" stroke-linecap="round"/>
+
+    </svg>

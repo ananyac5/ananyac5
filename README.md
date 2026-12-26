@@ -49,7 +49,18 @@ My interests span machine learning, computational biology, healthcare technology
 
 <div align="center">
 
-  <a href="https://github.com/ananyac5/triallens-ai">
+  
+  <a href="https://github.com/ananyac5/aegis">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/aegis.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="assets/aegis-light.svg"/>
+      <img src="assets/aegis.svg" width="100%" alt="AEGIS - Market and Risk Analytics Engine"/>
+    </picture>
+  </a>
+
+  <br/><br/>
+
+<a href="https://github.com/ananyac5/triallens-ai">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/triallens.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/triallens-light.svg"/>
